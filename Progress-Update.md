@@ -2,7 +2,7 @@
 
 TimbreWorks · November 2026. From a single muscle-wire limb to a distributed, biomimetic multi-limb body.
 
-**[View the live slideshow](https://strawbot.github.io/ActiveRobot/progress-deck/)**: arrow keys or click to move through it, with the limb video playing on slide 7.
+**[View the live slideshow](https://strawbot.github.io/ActiveRobot/progress-deck/)**: arrow keys or click to move through it, with the limb video playing on slide 7. Or try the **[Gait Lab](https://strawbot.github.io/ActiveRobot/gait-lab/)** simulation.
 
 ## Slides
 
@@ -248,6 +248,8 @@ TimbreWorks · November 2026. From a single muscle-wire limb to a distributed, b
 ### 30. Gait Lab: the quadruped in a browser
 
 ![Slide 30: Gait Lab: the quadruped in a browser](https://raw.githubusercontent.com/wiki/strawbot/ActiveRobot/images/slide-30.jpg)
+
+▶ **[Try the Gait Lab in your browser](https://strawbot.github.io/ActiveRobot/gait-lab/)**
 
 ---
 
